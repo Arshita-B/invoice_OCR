@@ -1,0 +1,2 @@
+OCR FAILED
+Processing failed: RuntimeError: Tesseract could not extract any text.

@@ -1,0 +1,8 @@
+SYNTHETIC TEST INVOICE
+Invoice: QA-207
+Vendor: Orchid Global
+Date: 2026-10-17
+Currency: USD
+Subtotal: 500.00
+Tax: 90.00
+Total: 590.00

@@ -1,0 +1,15 @@
+SYNTHETIC TEST INVOICE
+
+Invoice: TEST-001
+
+Vendor: Delta Technologies
+
+Date: 2026-11-15
+
+Currency: INR
+
+Subtotal: 2500.00
+
+Tax: 450.00
+
+Total: 2950.00

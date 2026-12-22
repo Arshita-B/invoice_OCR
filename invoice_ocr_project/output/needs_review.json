@@ -1,0 +1,38 @@
+[
+  {
+    "source_filename": "invoice-103-review.webp",
+    "status": "needs_review",
+    "review_reasons": [
+      "Missing or unreadable required field: invoice_date",
+      "Subtotal + tax does not equal total"
+    ],
+    "record": {
+      "invoice_number": "TNM-103",
+      "vendor": "Gamma Paper Co",
+      "vendor_normalized": "gamma paper co",
+      "invoice_date": null,
+      "currency": "INR",
+      "subtotal": "1000.00",
+      "tax": "180.00",
+      "total": "1170.00",
+      "raw_fields": {
+        "invoice_number": "TNM-103",
+        "vendor": "Gamma Paper Co",
+        "invoice_date": "[not supplied]",
+        "currency": "INR",
+        "subtotal": "1000.00",
+        "tax": "180.00",
+        "total": "1170.00"
+      }
+    },
+    "ocr_confidence": {
+      "invoice_number": 89.0,
+      "vendor": 95.0,
+      "invoice_date": 95.0,
+      "currency": 95.0,
+      "subtotal": 96.0,
+      "tax": 96.0,
+      "total": 96.0
+    }
+  }
+]

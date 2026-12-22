@@ -1,0 +1,7 @@
+SYNTHETIC TEST INVOICE
+Invoice: QA-205
+Vendor: Maple Works
+Currency: INR
+Subtotal: 800.00
+Tax: 144.00
+Total: 944.00

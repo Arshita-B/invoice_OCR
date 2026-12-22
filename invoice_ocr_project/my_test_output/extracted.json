@@ -1,0 +1,36 @@
+[
+  {
+    "source_filename": "test-001.png",
+    "status": "valid",
+    "review_reasons": [],
+    "record": {
+      "invoice_number": "TEST-001",
+      "vendor": "Delta Technologies",
+      "vendor_normalized": "delta technologies",
+      "invoice_date": "2026-11-15",
+      "currency": "INR",
+      "subtotal": "2500.00",
+      "tax": "450.00",
+      "total": "2950.00",
+      "raw_fields": {
+        "invoice_number": "TEST-001",
+        "vendor": "Delta Technologies",
+        "invoice_date": "2026-11-15",
+        "currency": "INR",
+        "subtotal": "2500.00",
+        "tax": "450.00",
+        "total": "2950.00"
+      }
+    },
+    "ocr_confidence": {
+      "invoice_number": 92.0,
+      "vendor": 96.0,
+      "invoice_date": 96.0,
+      "currency": 96.0,
+      "subtotal": 96.0,
+      "tax": 96.0,
+      "total": 96.0
+    },
+    "database_invoice_id": 1
+  }
+]

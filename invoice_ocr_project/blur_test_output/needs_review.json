@@ -1,0 +1,10 @@
+[
+  {
+    "source_filename": "08_low_quality.png",
+    "status": "needs_review",
+    "review_reasons": [
+      "Processing failed: RuntimeError: Tesseract could not extract any text.",
+      "Image is too blurry: please rescan"
+    ]
+  }
+]

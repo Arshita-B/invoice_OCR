@@ -1,0 +1,114 @@
+[
+  {
+    "source_filename": "05_missing_date.png",
+    "status": "needs_review",
+    "review_reasons": [
+      "Missing or unreadable required field: invoice_date"
+    ],
+    "record": {
+      "invoice_number": "QA-205",
+      "vendor": "Maple Works",
+      "vendor_normalized": "maple works",
+      "invoice_date": null,
+      "currency": "INR",
+      "subtotal": "800.00",
+      "tax": "144.00",
+      "total": "944.00",
+      "raw_fields": {
+        "invoice_number": "QA-205",
+        "vendor": "Maple Works",
+        "invoice_date": null,
+        "currency": "INR",
+        "subtotal": "800.00",
+        "tax": "144.00",
+        "total": "944.00"
+      }
+    },
+    "ocr_confidence": {
+      "invoice_number": 92.0,
+      "vendor": 96.0,
+      "currency": 96.0,
+      "subtotal": 96.0,
+      "tax": 96.0,
+      "total": 95.0
+    }
+  },
+  {
+    "source_filename": "06_total_mismatch.png",
+    "status": "needs_review",
+    "review_reasons": [
+      "Subtotal + tax does not equal total"
+    ],
+    "record": {
+      "invoice_number": "QA-206",
+      "vendor": "Amber Trading",
+      "vendor_normalized": "amber trading",
+      "invoice_date": "2026-10-16",
+      "currency": "INR",
+      "subtotal": "1000.00",
+      "tax": "180.00",
+      "total": "1250.00",
+      "raw_fields": {
+        "invoice_number": "QA-206",
+        "vendor": "Amber Trading",
+        "invoice_date": "2026-10-16",
+        "currency": "INR",
+        "subtotal": "1000.00",
+        "tax": "180.00",
+        "total": "1250.00"
+      }
+    },
+    "ocr_confidence": {
+      "invoice_number": 93.0,
+      "vendor": 96.0,
+      "invoice_date": 96.0,
+      "currency": 95.0,
+      "subtotal": 96.0,
+      "tax": 96.0,
+      "total": 96.0
+    }
+  },
+  {
+    "source_filename": "07_unsupported_currency.png",
+    "status": "needs_review",
+    "review_reasons": [
+      "Unsupported or unexpected currency: USD"
+    ],
+    "record": {
+      "invoice_number": "QA-207",
+      "vendor": "Orchid Global",
+      "vendor_normalized": "orchid global",
+      "invoice_date": "2026-10-17",
+      "currency": "USD",
+      "subtotal": "500.00",
+      "tax": "90.00",
+      "total": "590.00",
+      "raw_fields": {
+        "invoice_number": "QA-207",
+        "vendor": "Orchid Global",
+        "invoice_date": "2026-10-17",
+        "currency": "USD",
+        "subtotal": "500.00",
+        "tax": "90.00",
+        "total": "590.00"
+      }
+    },
+    "ocr_confidence": {
+      "invoice_number": 91.0,
+      "vendor": 96.0,
+      "invoice_date": 96.0,
+      "currency": 96.0,
+      "subtotal": 96.0,
+      "tax": 96.0,
+      "total": 96.0
+    }
+  },
+  {
+    "source_filename": "08_low_quality.png",
+    "status": "needs_review",
+    "review_reasons": [
+      "Processing failed: RuntimeError: Tesseract could not extract any text.",
+      "Image is too blurry: please rescan"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+CO Alpha Stationers
+R A Office & School Supplies I N VO I C E
+12, Nehru Market, Karol Bagh, New Delhi - 110005
+Phone: +91 98765 43210
+Invoice No.: AS-4587 | Dated: 15-Jan-2026 | Currency: INR
+Supplier: Alpha Stationers
+Bill To: § XYZ Education Pvt. Ltd.
+B-21, Sector 62, Noida — 201309
+A4 Printing Paper (Ream) 250.00 2,500.00
+Gel Pen (Pack of 10) 120.00 600.00
+Sub Total: 3,100.00
+GST (18%): 558.00
+Grand Total: 3,658.00
+Thank you for your business!

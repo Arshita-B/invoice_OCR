@@ -1,0 +1,30 @@
+[
+  {
+    "source_filename": "invoice-103-review.webp",
+    "values": {
+      "invoice_number": "TNM-103",
+      "vendor": "Gamma Paper Co",
+      "invoice_date": "2025-11-17",
+      "currency": "INR",
+      "subtotal": "1000.00",
+      "tax": "180.00",
+      "total": "1180.00"
+    },
+    "saved": true,
+    "reasons": []
+  },
+  {
+    "source_filename": "invoice-103-review.webp",
+    "values": {
+      "invoice_number": "TNM-103",
+      "vendor": "Gamma Paper Co",
+      "invoice_date": "2025-11-17",
+      "currency": "INR",
+      "subtotal": "1000.00",
+      "tax": "180.00",
+      "total": "1180.00"
+    },
+    "saved": true,
+    "reasons": []
+  }
+]

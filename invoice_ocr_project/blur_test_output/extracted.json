@@ -1,0 +1,44 @@
+[
+  {
+    "source_filename": "01_valid_clean.png",
+    "status": "valid",
+    "review_reasons": [],
+    "record": {
+      "invoice_number": "QA-201",
+      "vendor": "Northstar Supplies",
+      "vendor_normalized": "northstar supplies",
+      "invoice_date": "2026-10-12",
+      "currency": "INR",
+      "subtotal": "1200.00",
+      "tax": "216.00",
+      "total": "1416.00",
+      "raw_fields": {
+        "invoice_number": "QA-201",
+        "vendor": "Northstar Supplies",
+        "invoice_date": "2026-10-12",
+        "currency": "INR",
+        "subtotal": "1200.00",
+        "tax": "216.00",
+        "total": "1416.00"
+      }
+    },
+    "ocr_confidence": {
+      "invoice_number": 92.0,
+      "vendor": 96.0,
+      "invoice_date": 96.0,
+      "currency": 96.0,
+      "subtotal": 96.0,
+      "tax": 96.0,
+      "total": 96.0
+    },
+    "database_invoice_id": 1
+  },
+  {
+    "source_filename": "08_low_quality.png",
+    "status": "needs_review",
+    "review_reasons": [
+      "Processing failed: RuntimeError: Tesseract could not extract any text.",
+      "Image is too blurry: please rescan"
+    ]
+  }
+]

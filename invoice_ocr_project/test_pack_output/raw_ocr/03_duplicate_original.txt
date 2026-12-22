@@ -1,0 +1,10 @@
+SYNTHETIC TEST INVOICE
+
+Invoice: QA-203
+Vendor: Cedar Labs
+Date: 2026-10-14
+Currency: INR
+Subtotal: 3000.00
+Tax: 540.00
+
+Total: 3540.00

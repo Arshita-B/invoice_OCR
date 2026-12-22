@@ -1,0 +1,110 @@
+{
+ "invoice-101-copy.webp": {
+  "invoice_number": "TNM-101",
+  "vendor": "ACME OFFICE SUPPLIES",
+  "invoice_date": "2026-10-01",
+  "currency": "INR",
+  "subtotal": "1200.50",
+  "tax": "216.09",
+  "total": "1416.59"
+ },
+ "invoice-101.webp": {
+  "invoice_number": "TNM-101",
+  "vendor": "Acme Office Supplies",
+  "invoice_date": "2026-10-01",
+  "currency": "INR",
+  "subtotal": "1200.50",
+  "tax": "216.09",
+  "total": "1416.59"
+ },
+ "invoice-102.webp": {
+  "invoice_number": "TNM-102",
+  "vendor": "Beta Print Studio",
+  "invoice_date": "2026-10-02",
+  "currency": "INR",
+  "subtotal": "1500.00",
+  "tax": "270.00",
+  "total": "1770.00"
+ },
+ "invoice-103-review.webp": {
+  "invoice_number": "TNM-103",
+  "vendor": "Gamma Paper Co",
+  "invoice_date": null,
+  "currency": "INR",
+  "subtotal": "1000.00",
+  "tax": "180.00",
+  "total": "1170.00"
+ },
+ "01_valid_clean.png": {
+  "invoice_number": "QA-201",
+  "vendor": "Northstar Supplies",
+  "invoice_date": "2026-10-12",
+  "currency": "INR",
+  "subtotal": "1200.00",
+  "tax": "216.00",
+  "total": "1416.00"
+ },
+ "02_valid_moderate.png": {
+  "invoice_number": "QA-202",
+  "vendor": "Blue River Systems",
+  "invoice_date": "2026-10-13",
+  "currency": "INR",
+  "subtotal": "2500.00",
+  "tax": "450.00",
+  "total": "2950.00"
+ },
+ "03_duplicate_original.png": {
+  "invoice_number": "QA-203",
+  "vendor": "Cedar Labs",
+  "invoice_date": "2026-10-14",
+  "currency": "INR",
+  "subtotal": "3000.00",
+  "tax": "540.00",
+  "total": "3540.00"
+ },
+ "04_duplicate_copy.png": {
+  "invoice_number": "QA-203",
+  "vendor": "Cedar Labs",
+  "invoice_date": "2026-10-14",
+  "currency": "INR",
+  "subtotal": "3000.00",
+  "tax": "540.00",
+  "total": "3540.00"
+ },
+ "05_missing_date.png": {
+  "invoice_number": "QA-205",
+  "vendor": "Maple Works",
+  "invoice_date": null,
+  "currency": "INR",
+  "subtotal": "800.00",
+  "tax": "144.00",
+  "total": "944.00"
+ },
+ "06_total_mismatch.png": {
+  "invoice_number": "QA-206",
+  "vendor": "Amber Trading",
+  "invoice_date": "2026-10-16",
+  "currency": "INR",
+  "subtotal": "1000.00",
+  "tax": "180.00",
+  "total": "1250.00"
+ },
+ "07_unsupported_currency.png": {
+  "invoice_number": "QA-207",
+  "vendor": "Orchid Global",
+  "invoice_date": "2026-10-17",
+  "currency": "USD",
+  "subtotal": "500.00",
+  "tax": "90.00",
+  "total": "590.00"
+ },
+ "test-001.png": {
+  "invoice_number": "TEST-001",
+  "vendor": "Delta Technologies",
+  "invoice_date": "2026-11-15",
+  "currency": "INR",
+  "subtotal": "2500.00",
+  "tax": "450.00",
+  "total": "2950.00"
+ }
+}

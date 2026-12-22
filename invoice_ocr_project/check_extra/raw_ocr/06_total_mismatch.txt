@@ -1,0 +1,8 @@
+SYNTHETIC TEST INVOICE
+Invoice: QA-206
+Vendor: Amber Trading
+Date: 2026-10-16
+Currency: INR
+Subtotal: 1000.00
+Tax: 180.00
+Total: 1250.00
